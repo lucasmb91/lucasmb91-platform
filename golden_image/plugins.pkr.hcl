@@ -8,9 +8,9 @@ packer {
       source  = "github.com/hashicorp/azure"
       version = "~> 2"
     }
-    ansible = {
-      version = "~> 1"
-      source = "github.com/hashicorp/ansible"
+    proxmox = {
+      version = ">= 1.1.3"
+      source  = "github.com/hashicorp/proxmox"
     }
   }
 }
