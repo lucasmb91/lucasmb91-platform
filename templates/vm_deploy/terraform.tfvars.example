@@ -1,0 +1,10 @@
+# Exemplo de arquivo de variáveis locais (terraform.tfvars)
+# Copie este arquivo para "terraform.tfvars" e preencha as configurações específicas.
+
+vm_name          = "rhel-server-01"
+node_name        = "pve-01"
+cpu_cores        = 4
+memory           = 16384
+os_disk_size     = 20
+data_disk_size   = 100
+template_file_id = "local:iso/rhel9.img"
